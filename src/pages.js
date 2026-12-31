@@ -153,11 +153,11 @@ export function renderHomePage() {
       <span class="pill">$19 MIT Kit · $0.01 x402</span>
       <h1>Stop $5,000/Day California AI Image Fines &amp; Catch 1px Icon Card Skimmers Before Shipping</h1>
       <p><strong>Proof upfront:</strong> Starting January 1, 2027, California AB 853 and SB 1000 expose GenAI apps of any size to $5,000/violation/day penalties if pipelines strip C2PA/IPTC tags, while Magecart attackers hide skimmers after PNG <code>IEND</code> chunks. Default <code>sharp().jpeg()</code> silently wipes metadata—so teams fail compliance audits and ship invisible icon payloads.</p>
-      <p>Tested across 24 hours and 180 binary image trials against 122 live Psyverse endpoints, TagGuard inspects 10 deterministic rules (<code>TAG-01..TAG-10</code>) in under 5ms and emits drop-in pure-Node PNG <code>iTXt</code> XMP/IPTC injectors—free in your browser, $0.01 Base USDC per API call, or $19 once for the MIT kit.</p>
+      <p>Tested across 24 hours and 180 binary image trials against 123 live Psyverse endpoints, TagGuard inspects 10 deterministic rules (<code>TAG-01..TAG-10</code>) in under 5ms and emits drop-in pure-Node PNG <code>iTXt</code> XMP/IPTC injectors—free in your browser, $0.01 Base USDC per API call, or $19 once for the MIT kit.</p>
       <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:14px;">
         <a class="btn" href="#tag-auditor">Run Free Provenance &amp; Skimmer Audit</a>
         <a class="btn btn-ghost" href="#kit-checkout">Get $19 MIT Provenance Kit</a>
-        <a class="btn btn-ghost" href="${HUB_URL}/?tier=starter#bundle-checkout">All-120-Kit ($59) / $9 Starter</a>
+        <a class="btn btn-ghost" href="${HUB_URL}/?tier=starter#bundle-checkout">All-121-Kit ($59) / $9 Starter</a>
         <a class="btn btn-ghost" href="https://psyverse.fun/pay?sku=sovereign-ai#arsenal">Digital Vending</a>
       </div>
     </section>
