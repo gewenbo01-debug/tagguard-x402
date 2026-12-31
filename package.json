@@ -1,0 +1,32 @@
+{
+  "name": "tagguard-x402",
+  "version": "1.0.0",
+  "description": "Zero-dependency California AB 853 / SB 942 / SB 1000 AI image provenance (C2PA / IPTC / XMP) compliance auditor, PNG/JPEG/SVG polyglot skimmer detector & metadata injector via x402 ($0.01 Base USDC), MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "tagguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "c2pa",
+    "ab-853",
+    "sb-942",
+    "sb-1000",
+    "ai-watermark",
+    "iptc-digital-source-type",
+    "provenance",
+    "polyglot-skimmer",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
