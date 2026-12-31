@@ -1,5 +1,7 @@
 # TagGuard x402 · CA AB 853 / SB 942 Provenance & Polyglot Skimmer Auditor
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-tagguard-x402-86410795/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-tagguard-x402-86410795)
+
 Zero-dependency California **AB 853 / SB 942 / SB 1000** AI image provenance (`C2PA` / `IPTC trainedAlgorithmicMedia` / `XMP`) compliance scanner, binary PNG/JPEG/WebP/SVG polyglot card-skimmer detector, and pure-Node `iTXt` metadata injector.
 
 ## Links
