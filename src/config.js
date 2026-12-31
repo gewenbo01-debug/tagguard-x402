@@ -314,7 +314,7 @@ export const TAGGUARD_GUIDES = [
       },
       {
         q: "How do I upgrade from a single-tool kit to all 120 kits?",
-        a: "Visit Sovereign AI Hub to unlock the $9 Top-5 Starter Pack or the $59 All-121-Kit Bundle across 123 live Psyverse tools.",
+        a: "Visit Sovereign AI Hub to unlock the $9 Top-5 Starter Pack or the $59 All-125-Kit Bundle across 123 live Psyverse tools.",
       },
     ],
   },
