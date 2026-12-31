@@ -8,7 +8,7 @@ export const KIT_FILES = [
 - Live Auditor: ${CANONICAL_URL}
 - GitHub: ${GITHUB_REPO_URL}
 - Settlement / Wallet: ${PAY_TO_ADDRESS} (gewenbo.eth) | ${PAYMENT_PORTAL}
-- Full Stack Bundle (127 Tools · 125 Kits · $59 vs $2,575): ${HUB_URL}
+- Full Stack Bundle (128 Tools · 125 Kits · $59 vs $2,594): ${HUB_URL}
 
 ## Included Production Modules (Zero External Dependencies)
 1. \`tag-auditor.mjs\` — Binary PNG/JPEG/WebP/SVG + Sharp/FFmpeg/Canvas compliance & polyglot skimmer scanner.
